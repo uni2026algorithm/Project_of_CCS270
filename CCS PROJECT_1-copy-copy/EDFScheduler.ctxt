@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=EDFScheduler
+comment1.params=tasks
+comment1.target=java.util.List\ schedule(java.util.List)
+comment2.params=t1\ t2
+comment2.target=int\ compare(Task,\ Task)
+comment3.params=t1\ t2
+comment3.target=int\ compare(Task,\ Task)
+numComments=4

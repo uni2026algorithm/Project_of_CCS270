@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=Task
+comment1.params=name\ priority\ deadline\ duration
+comment1.target=Task(java.lang.String,\ int,\ java.time.LocalDate,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=
+comment3.target=int\ getPriority()
+comment4.params=
+comment4.target=java.time.LocalDate\ getDeadline()
+comment5.params=
+comment5.target=int\ getDuration()
+comment6.params=
+comment6.target=java.lang.String\ toString()
+numComments=7
